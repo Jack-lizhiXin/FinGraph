@@ -49,3 +49,8 @@ python3 scripts/catalog.py --find "C2 仅少量可信正常标签"
 本库收录论文出处、中文阅读笔记、数据获取入口和实验代码。教学示例使用虚构数据。第三方论文和数据请从原发布方获取，并遵循其使用条款。
 
 校验：`python3 scripts/catalog.py --check`；`python3 scripts/verify_extended.py`；`python3 -m unittest discover -s pilots/elliptic -p 'test_*.py'`。
+
+
+## 账户风险网页原型
+
+[源码与运行说明](pilots/account-risk-demo/README.md)：2026-11-26 场景展示版；运行数据通过授权渠道另行提供。

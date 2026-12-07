@@ -1,0 +1,10 @@
+# Install in a separate Python environment when local inference is needed.
+# Historical artifacts used scikit-learn 1.7.2 and torch-geometric 2.8.1.
+numpy>=2.3,<3
+scipy>=1.16,<2
+joblib>=1.5,<2
+scikit-learn==1.7.2
+threadpoolctl>=3.6,<4
+torch>=2.5,<3
+torch-geometric==2.8.1
+xxhash>=3.6,<4
